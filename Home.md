@@ -1,1 +1,1 @@
-Welcome to the Sonic RoR2 Wiki! This page is primarily for modders looking to add to the Sonic mod. This wiki is VERY UNFINISHED.
+Welcome to the Sonic RoR2 Wiki! This wiki is primarily for modders looking to add to the Sonic mod, whether it be new skins, new skills, new transformations, whatever. This wiki is VERY UNFINISHED.
