@@ -11,5 +11,8 @@ The mesh and material for a form are stored in a struct called a RenderReplaceme
 ## Example
 Example of me adding a new skin for the Super form
 ```
-SonicTheHedgehog.Modules.Forms.AddSkinForForm("DS_GAMING_EXAMPLE_SKIN_NAME_TOKEN", new RenderReplacements { material = yourMaterial, mesh = yourMesh }, ref Forms.superSonicDef)
+SonicTheHedgehog.Modules.Forms.AddSkinForForm(
+"DS_GAMING_EXAMPLE_SKIN_NAME_TOKEN", 
+new RenderReplacements { material = yourMaterial, mesh = yourMesh }, 
+ref Forms.superSonicDef);
 ```
